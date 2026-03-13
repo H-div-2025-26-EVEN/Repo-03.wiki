@@ -23,29 +23,48 @@
 2.2 Function tree
 
 ***
-| Sl.No | Subsystem        | Components                                                                 |
-|-------|------------------|----------------------------------------------------------------------------|
-| 1     | Inputs           | Base support, Bobbin holders, Tensioners, Alignment frame, Mounting hardware |
-| 2     | Thread Movement  | Guide threads, Tension control, Breakage detection, Lubrication system, Thread sensors |
-| 3     | Control System   | DC Motor, Speed control, Power supply, Motor driver, Control panel          |
 
+[ Braiding Machine Prototype ]
+            │
+ ┌──────────┼──────────┐
+ │          │          │
+ ▼          ▼          ▼
+[Inputs]   [Thread Movement]   [Control System]
+   │             │                  │
+ ┌─┼─┐       ┌──┼──┐           ┌───┼───┐
+ ▼ ▼ ▼       ▼  ▼  ▼           ▼   ▼   ▼
+[Base support]   [Guide threads]     [DC Motor]
+[Bobbin holders] [Tension control]   [Speed control]
+[Tensioners]     [Breakage detection][Power supply]
+[Alignment frame][Lubrication system][Motor driver]
+[Mounting hardware][Thread sensors]  [Control panel]
 ***
+
 2.3 Functional Clustering
 
 ***
-| Main Function   | Subfunctions / Components                                                   |
-|-----------------|------------------------------------------------------------------------------|
-| Inputs          | - Base support <br> - Bobbin holders <br> - Tensioners <br> - Alignment frame <br> - Mounting hardware |
-| Thread Movement | - Guide threads <br> - Tension control <br> - Breakage detection <br> - Lubrication system <br> - Thread sensors |
-| Control System  | - DC Motor <br> - Speed control <br> - Power supply <br> - Motor driver <br> - Control panel |
+[ Braiding Machine Prototype ]
+            │
+ ┌──────────┼──────────┐
+ │          │          │
+ ▼          ▼          ▼
+[Inputs]        [Thread Movement]        [Control System]
+   │                  │                       │
+ ┌─┼─┐            ┌───┼───┐              ┌────┼────┐
+ ▼ ▼ ▼            ▼  ▼  ▼                ▼    ▼    ▼
+[Base support]    [Guide threads]        [DC Motor]
+[Bobbin holders]  [Tension control]      [Speed control]
+[Tensioners]      [Breakage detection]   [Power supply]
+[Alignment frame] [Lubrication system]   [Motor driver]
+[Mounting hardware][Thread sensors]      [Control panel]
 
 ***
 2.4 Sub Systems Identified
 
 ***
-1.Inputs
-2.Thread Movement
-3.Control System
+`1.Inputs`
+`2.Thread Movement`
+`3.Control System`
 
 ***
 
@@ -91,7 +110,7 @@
 
 ***
 
-2.6.1 Concept 1
+2.6.5 Concept 5
 
 ***
 <img width="504" height="626" alt="Screenshot 2026-03-13 173825" src="https://github.com/user-attachments/assets/473303e2-2d1d-45dc-ac1e-c16b0b494521" />
