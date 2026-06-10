@@ -8,13 +8,45 @@ Braiding machines are devices used to interlace three or more strands of thread,
 Manual braiding machines require human effort to move and arrange the threads. They are simple, low-cost, and suitable for small-scale applications. However, production speed is low and braid quality may vary.
 
 **Advantages:**
-
 Low cost
 Easy to operate
 No electrical power required
 
 **Disadvantages:**
-
 Time-consuming
 Inconsistent braid quality
 High manual effort
+
+**2. Semi-Automatic Braiding Machine**
+
+Semi-automatic braiding machines combine manual setup with motor-driven operation. The user loads the threads, while the machine performs the braiding process automatically.
+
+**Advantages:**
+Reduced manual effort
+Better braid consistency
+Affordable compared to fully automatic systems
+
+**Disadvantages:**
+Requires operator supervision
+Limited automation
+
+**3. Fully Automatic Braiding Machine**
+
+Fully automatic braiding machines perform thread feeding, tension control, monitoring, and braiding with minimal human intervention.
+
+**Advantages:**
+High production rate
+Excellent braid quality
+Suitable for industrial applications
+
+**Disadvantages:**
+High cost
+Complex maintenance
+
+**2.2 Thread Guiding Mechanisms**
+Fixed Guide System
+The threads pass through stationary guides that maintain alignment during braiding.
+Rotating Carrier System
+Bobbins are mounted on rotating carriers that move in predefined paths to create braid patterns.
+Tension-Control Mechanism
+Spring-loaded or adjustable tensioners ensure uniform tension across all threads.
