@@ -61,3 +61,35 @@ DC motors provide rotational motion to move the bobbin carriers and create braid
 
 Educational prototypes
 Low-cost braiding machine
+
+**Stepper Motor Drive**
+
+Stepper motors offer precise position control and are suitable for advanced braiding applications.
+
+**Applications:**
+
+Precision braiding systems
+Automated textile machines
+
+**Servo Motor Drive**
+
+Servo motors provide high accuracy and speed control for industrial braiding operations.
+
+**Applications:**
+
+High-speed production systems
+Industrial automation
+
+**2.4 Sensors Used in Braiding Machines**
+
+Thread Break Detection Sensor
+
+Detects thread breakage and stops the machine automatically.
+
+Tension Monitoring Sensor
+
+Measures thread tension to maintain braid quality.
+
+Position Sensor
+
+Tracks carrier movement and ensures proper braid formation.
