@@ -83,15 +83,12 @@ Industrial automation
 **2.4 Sensors Used in Braiding Machines**
 
 **Thread Break Detection Sensor**
-
 Detects thread breakage and stops the machine automatically.
 
 **Tension Monitoring Sensor**
-
 Measures thread tension to maintain braid quality.
 
 **Position Sensor**
-
 Tracks carrier movement and ensures proper braid formation.
 
 **2.5 Applications of Braiding Machines**
@@ -102,3 +99,9 @@ Tracks carrier movement and ensures proper braid formation.
 * Medical sutures
 * Decorative products
 * Industrial wire braiding
+
+**References**
+https://en.wikipedia.org/wiki/Braiding
+https://en.wikipedia.org/wiki/Braiding_machine
+https://www.textileschool.com/
+https://www.sciencedirect.com/topics/engineering/braiding-machine
