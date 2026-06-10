@@ -101,7 +101,7 @@ Tracks carrier movement and ensures proper braid formation.
 * Industrial wire braiding
 
 **References**
-https://en.wikipedia.org/wiki/Braiding
-https://en.wikipedia.org/wiki/Braiding_machine
-https://www.textileschool.com/
-https://www.sciencedirect.com/topics/engineering/braiding-machine
+* https://en.wikipedia.org/wiki/Braiding
+* https://en.wikipedia.org/wiki/Braiding_machine
+* https://www.textileschool.com/
+* https://www.sciencedirect.com/topics/engineering/braiding-machine
