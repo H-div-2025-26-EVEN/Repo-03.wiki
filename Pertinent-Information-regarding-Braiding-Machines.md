@@ -44,6 +44,7 @@ High cost
 Complex maintenance
 
 **2.2 Thread Guiding Mechanisms**
+
 Fixed Guide System
 The threads pass through stationary guides that maintain alignment during braiding.
 Rotating Carrier System
