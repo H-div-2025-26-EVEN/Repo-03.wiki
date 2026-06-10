@@ -51,3 +51,13 @@ Rotating Carrier System
 Bobbins are mounted on rotating carriers that move in predefined paths to create braid patterns.
 Tension-Control Mechanism
 Spring-loaded or adjustable tensioners ensure uniform tension across all threads.
+
+**2.3 Drive Systems Used in Braiding Machines**
+
+DC Motor Drive
+DC motors provide rotational motion to move the bobbin carriers and create braid patterns.
+
+**Applications:**
+
+Educational prototypes
+Low-cost braiding machine
